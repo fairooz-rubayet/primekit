@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""primekit — small prime-number toolkit.
+"""primekit, small prime-number toolkit.
 
 Sieve of Eratosthenes, deterministic Miller-Rabin primality for 64-bit
 integers, prime factorisation, and nth-prime lookup.
